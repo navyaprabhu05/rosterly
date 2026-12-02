@@ -2,7 +2,7 @@
 
 A browser-based tool for an operations manager to **plan, generate, validate and change** monthly rosters for a CX/ops team spread across many D2C brands, processes and pods.
 
-> **Live app:** `https://rosterly-neon.vercel.app` · **Demo video:** `<add link>` · **Approach note:** [APPROACH.md](APPROACH.md)
+> **Live app:** `https://rosterly-neon.vercel.app` · **Demo video:** `https://drive.google.com/file/d/1wCfUeC2AII1WWs0omzZMbQP33QC5AnR3/view?usp=sharing` · **Approach note:** [APPROACH.md](APPROACH.md)
 
 The focus is the scheduling problem, not the calendar UI: a deterministic constraint-aware generator, an **independent validator** that re-checks every rule on any roster (generated or hand-edited), ranked fixes for every conflict, and a change workflow that previews impact before anything is committed.
 
